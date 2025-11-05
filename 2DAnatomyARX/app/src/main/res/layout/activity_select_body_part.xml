@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="0dp"
+    android:paddingTop="70dp"
+    android:paddingBottom="70dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:background="#210F37"
+        android:paddingTop="40dp">
+
+        <Button
+            android:id="@+id/btnBrain"
+            android:layout_width="280dp"
+            android:layout_height="wrap_content"
+            android:text="Brain"
+            android:layout_marginBottom="30dp"
+            android:paddingTop="12dp"
+            android:paddingBottom="12dp"
+            android:minWidth="0dp"
+            android:textSize="20sp"
+            android:background="@drawable/button_background"/>
+
+        <Button
+            android:id="@+id/btnFace"
+            android:layout_width="280dp"
+            android:layout_height="wrap_content"
+            android:text="Face"
+            android:layout_marginBottom="30dp"
+            android:paddingTop="12dp"
+            android:paddingBottom="12dp"
+            android:minWidth="0dp"
+            android:textSize="20sp"
+            android:background="@drawable/button_background"/>
+
+        <Button
+            android:id="@+id/btnHand"
+            android:layout_width="280dp"
+            android:layout_height="wrap_content"
+            android:text="Hand"
+            android:layout_marginBottom="30dp"
+            android:paddingTop="12dp"
+            android:paddingBottom="12dp"
+            android:minWidth="0dp"
+            android:textSize="20sp"
+            android:background="@drawable/button_background"/>
+
+        <Button
+            android:id="@+id/btnHeart"
+            android:layout_width="280dp"
+            android:layout_height="wrap_content"
+            android:text="Heart"
+            android:layout_marginBottom="30dp"
+            android:paddingTop="12dp"
+            android:paddingBottom="12dp"
+            android:minWidth="0dp"
+            android:textSize="20sp"
+            android:background="@drawable/button_background"/>
+
+        <Button
+            android:id="@+id/btnEye"
+            android:layout_width="280dp"
+            android:layout_height="wrap_content"
+            android:text="Eye"
+            android:layout_marginBottom="30dp"
+            android:paddingTop="12dp"
+            android:paddingBottom="12dp"
+            android:minWidth="0dp"
+            android:textSize="20sp"
+            android:background="@drawable/button_background"/>
+
+        <Button
+            android:id="@+id/btnNose"
+            android:layout_width="280dp"
+            android:layout_height="wrap_content"
+            android:text="Nose"
+            android:layout_marginBottom="30dp"
+            android:paddingTop="12dp"
+            android:paddingBottom="12dp"
+            android:minWidth="0dp"
+            android:textSize="20sp"
+            android:background="@drawable/button_background"/>
+
+        <Button
+            android:id="@+id/btnEar"
+            android:layout_width="280dp"
+            android:layout_height="wrap_content"
+            android:text="Ear"
+            android:layout_marginBottom="30dp"
+            android:paddingTop="12dp"
+            android:paddingBottom="12dp"
+            android:minWidth="0dp"
+            android:textSize="20sp"
+            android:background="@drawable/button_background"/>
+
+        <Button
+            android:id="@+id/btnLungs"
+            android:layout_width="280dp"
+            android:layout_height="wrap_content"
+            android:text="Lungs"
+            android:layout_marginBottom="30dp"
+            android:paddingTop="12dp"
+            android:paddingBottom="12dp"
+            android:minWidth="0dp"
+            android:textSize="20sp"
+            android:background="@drawable/button_background"/>
+
+    </LinearLayout>
+</ScrollView>

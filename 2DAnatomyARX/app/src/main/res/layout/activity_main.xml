@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="0dp"
+    android:paddingTop="70dp"
+    android:paddingBottom="70dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:background="@drawable/background"
+        android:scaleType="centerCrop"
+
+    android:paddingTop="40dp">
+
+    <Button
+        android:id="@+id/selectBodyPartButton"
+        android:layout_width="280dp"
+        android:layout_height="wrap_content"
+        android:text="Select a Body Part"
+        android:layout_marginBottom="30dp"
+        android:paddingTop="12dp"
+        android:paddingBottom="12dp"
+        android:minWidth="0dp"
+        android:textSize="17sp"
+        android:background="@drawable/button_background"/>
+
+    <Button
+        android:id="@+id/notesButton"
+        android:layout_width="280dp"
+        android:layout_height="wrap_content"
+        android:text="Notes"
+        android:layout_marginBottom="30dp"
+        android:paddingTop="12dp"
+        android:paddingBottom="12dp"
+        android:minWidth="0dp"
+        android:textSize="17sp"
+        android:background="@drawable/button_background"/>
+
+    <Button
+        android:id="@+id/bookmarkButton"
+        android:layout_width="280dp"
+        android:layout_height="wrap_content"
+        android:text="Bookmark"
+        android:layout_marginBottom="30dp"
+        android:paddingTop="12dp"
+        android:paddingBottom="12dp"
+        android:minWidth="0dp"
+        android:textSize="17sp"
+        android:background="@drawable/button_background"/>
+
+    <Button
+        android:id="@+id/quizButton"
+        android:layout_width="280dp"
+        android:layout_height="wrap_content"
+        android:text="Quiz"
+        android:layout_marginBottom="30dp"
+        android:paddingTop="12dp"
+        android:paddingBottom="12dp"
+        android:minWidth="0dp"
+        android:textSize="17sp"
+        android:background="@drawable/button_background"/>
+
+    <Button
+        android:id="@+id/flashcardsButton"
+        android:layout_width="280dp"
+        android:layout_height="wrap_content"
+        android:text="Flashcards"
+        android:layout_marginBottom="30dp"
+        android:paddingTop="12dp"
+        android:paddingBottom="12dp"
+        android:minWidth="0dp"
+        android:textSize="17sp"
+        android:background="@drawable/button_background"/>
+
+    <Button
+        android:id="@+id/videosButton"
+        android:layout_width="280dp"
+        android:layout_height="wrap_content"
+        android:text="Videos"
+        android:layout_marginBottom="30dp"
+        android:paddingTop="12dp"
+        android:paddingBottom="12dp"
+        android:minWidth="0dp"
+        android:textSize="17sp"
+        android:background="@drawable/button_background"/>
+
+    <Button
+        android:id="@+id/feedbackButton"
+        android:layout_width="280dp"
+        android:layout_height="wrap_content"
+        android:text="Send Feedback"
+        android:layout_marginBottom="30dp"
+        android:paddingTop="12dp"
+        android:paddingBottom="12dp"
+        android:minWidth="0dp"
+        android:textSize="17sp"
+        android:background="@drawable/button_background"/>
+
+    <Button
+        android:id="@+id/logoutButton"
+        android:layout_width="280dp"
+        android:layout_height="wrap_content"
+        android:text="@string/logout"
+        android:layout_marginBottom="30dp"
+        android:paddingTop="12dp"
+        android:paddingBottom="12dp"
+        android:minWidth="0dp"
+        android:textSize="17sp"
+        android:background="@drawable/button_background"/>
+
+</LinearLayout>
+    </ScrollView>

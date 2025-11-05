@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">2D Anatomy ARX</string>
+    <string name="body_part_name">Body Part Name</string>
+    <string name="body_part_image_desc">Body Part Image</string>
+    <string name="no_bookmarks_saved_yet">No bookmarks saved yet.</string>
+    <string name="logout">Logout</string>
+    <string name="already_have_account_login">Already Have an Account? Login</string>
+    <string name="register">Register</string>
+    <string name="email">Email</string>
+    <string name="Password">Password</string>
+    <string name="login">Login</string>
+    <string name="click_to_register">Click to Register</string>
+    <string name="no_notes_saved_yet">No notes saved yet.</string> </resources>

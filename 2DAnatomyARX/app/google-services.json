@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "228239477412",
+    "project_id": "anatomy-d5223",
+    "storage_bucket": "anatomy-d5223.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:228239477412:android:5d7da1ed1384717e1b7431",
+        "android_client_info": {
+          "package_name": "com.example.a2danatomyark"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC4pVFhC5fM7H8NlZRj9EXG5gguXCvuu8E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

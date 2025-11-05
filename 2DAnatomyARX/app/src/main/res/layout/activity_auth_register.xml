@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:paddingStart="15dp"
+    android:paddingEnd="15dp"
+    android:gravity="center_horizontal"
+    android:background="#210F37"
+    android:paddingTop="35dp"
+    android:paddingBottom="30dp"
+    tools:context=".Register">
+
+    <!-- Already Have an Account? Login Link -->
+<TextView
+android:id="@+id/loginNowButton"
+android:text="@string/already_have_account_login"
+android:textSize="20sp"
+android:textStyle="bold"
+android:paddingTop="15dp"
+android:paddingBottom="10dp"
+android:paddingEnd="8dp"
+android:clickable="true"
+android:focusable="true"
+android:background="?android:attr/selectableItemBackground"
+android:layout_width="wrap_content"
+android:layout_height="wrap_content"
+android:layout_gravity="end"
+android:textColor="#FFFF" />
+
+    <!-- Register Title -->
+<LinearLayout
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:orientation="vertical"
+android:gravity="center_horizontal"
+android:layout_marginTop="30dp">
+
+<TextView
+    android:id="@+id/registerTitle"
+    android:text="@string/register"
+    android:textSize="30sp"
+    android:textStyle="bold"
+    android:layout_marginBottom="25dp"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:textColor="#FFFF" />
+
+<!-- Email input with white background -->
+<com.google.android.material.textfield.TextInputLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="20dp"
+    app:boxBackgroundMode="filled"
+    app:boxBackgroundColor="#FFFFFF">
+    <com.google.android.material.textfield.TextInputEditText
+        android:id="@+id/email"
+        android:hint="@string/email"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="#AF3E3E"
+        android:background="#FFFFFF"
+        android:paddingTop="18dp"
+        android:paddingBottom="18dp"
+        android:paddingLeft="10dp"
+        android:paddingRight="10dp"/>
+</com.google.android.material.textfield.TextInputLayout>
+
+<!-- Password input with white background -->
+<com.google.android.material.textfield.TextInputLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="20dp"
+    app:boxBackgroundMode="filled"
+    app:boxBackgroundColor="#FFFFFF">
+    <com.google.android.material.textfield.TextInputEditText
+        android:id="@+id/password"
+        android:hint="@string/Password"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="textPassword"
+        android:textColor="#000000"
+        android:background="#FFFFFF"
+        android:paddingTop="18dp"
+        android:paddingBottom="18dp"
+        android:paddingLeft="10dp"
+        android:paddingRight="10dp"/>
+</com.google.android.material.textfield.TextInputLayout>
+
+<ProgressBar
+    android:id="@+id/progressBar"
+    android:visibility="gone"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="10dp" />
+
+<!-- Register Button -->
+<Button
+    android:id="@+id/btn_register"
+    android:text="@string/register"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="20dp"
+    android:background="#AF3E3E"
+    android:textColor="#FFFFFF"
+    android:padding="16dp"
+    android:textSize="20sp"
+    />
+</LinearLayout>
+
+    </LinearLayout>

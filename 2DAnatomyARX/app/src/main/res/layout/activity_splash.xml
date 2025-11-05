@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#210F37"> <!-- Set background color -->
+
+    <!-- LinearLayout to hold text and image side by side -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_centerInParent="true"
+        android:gravity="center">
+
+        <!-- TextView for the text part -->
+        <TextView
+            android:id="@+id/splashText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="AnatomyARX"
+            android:textSize="40sp"
+            android:textColor="#7C4585"
+        android:textStyle="bold"
+        android:layout_marginEnd="8dp" />
+
+        <!-- ImageView for the image part -->
+        <ImageView
+            android:id="@+id/splashImage"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:src="@drawable/skeleton" />
+    </LinearLayout>
+</RelativeLayout>
